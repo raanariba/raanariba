@@ -99,31 +99,34 @@ Automatización de flujos de trabajo, integración de sistemas empresariales y m
 
 **Proyectos institucionales**
 
-- **SEDUC:** participación en sistemas nacionales de información educativa, entre ellos [SACE](https://sace.se.gob.hn/) (administración de centros educativos, matrícula, evaluación y promoción estudiantil) y **SIIEH**.
-- **Colegio Médico de Honduras:**
-  - [CENEMEC](https://cenemec.colegiomedicohn.com/) (acceso institucional): el **Sistema de Administración de Sociedades (SAS)** se incorporó como módulo de la plataforma. Trabajo en su desarrollo, mantenimiento e integración para la gestión administrativa y de datos de sociedades médicas.
-  - [LEGAL CMH](https://legal.colegiomedicohn.com/): desarrollo en curso y mantenimiento del sistema de gestión de procesos legales, con digitalización de trámites, lógica backend, bases de datos y reportes en Laravel, PHP y MySQL.
-  - **Sistema de Certificados Médicos:** mantenimiento de la plataforma y de bases de datos de gran volumen, con respaldo, recuperación y verificación de integridad, consistencia y disponibilidad.
-  - **Soporte de servidores en producción y preparación para la migración:** [Certificado Vial](https://certificadovial.colegiomedico.hn/) y [CMH en Línea](https://online.colegiomedico.hn/), ambos con portales públicos. En CMH en Línea también realicé diagnóstico y optimización de aplicaciones, servicios web y bases de datos.
+| Proyecto | Alcance | Mi aporte |
+| --- | --- | --- |
+| [SACE](https://sace.se.gob.hn/) y **SIIEH** | Sistemas nacionales de información educativa. SACE abarca centros educativos, matrícula, evaluación y promoción estudiantil. | Desarrollo y administración de sistemas educativos para SEDUC. |
+| [CENEMEC](https://cenemec.colegiomedicohn.com/) | Sistema de Administración de Sociedades (SAS), módulo en desarrollo con acceso institucional. | Desarrollo, mantenimiento e integración de funciones para la gestión administrativa y de datos de sociedades médicas. |
+| [LEGAL CMH](https://legal.colegiomedicohn.com/) | Sistema de gestión de procesos legales del CMH, en desarrollo. | Backend, mantenimiento, digitalización de trámites, gestión de datos y reportes con Laravel, PHP y MySQL. |
+| **Sistema de Certificados Médicos** | Plataforma institucional del CMH con bases de datos de gran volumen. | Mantenimiento, respaldo, recuperación y controles de integridad, consistencia y disponibilidad. |
+| [Certificado Vial](https://certificadovial.colegiomedico.hn/) y [CMH en Línea](https://online.colegiomedico.hn/) | Portales públicos del CMH en producción. | Soporte de servidores y preparación de la migración. En CMH en Línea, también diagnóstico y optimización de aplicaciones, servicios web y bases de datos. |
 
 **Proyectos profesionales independientes · sitios públicos**
 
-Sitios corporativos de los sectores médico y de arquitectura, disponibles al público y aún en desarrollo. Los proyectos del sector médico utilizan Next.js, React y TypeScript.
+Los tres sitios están en línea y siguen en desarrollo. SURMEDIC y BIOSYNTESIS utilizan Next.js, React y TypeScript.
 
-- [SURMEDIC](https://surmedichn.com/): sitio responsivo con catálogo de productos y dispositivos médicos, optimización de SEO y rendimiento, gestión de dominios y DNS, y despliegue en DigitalOcean App Platform.
-- [BIOSYNTESIS](https://biosyntesishn.com/): sitio de soluciones médicas, ortopedia e implantes quirúrgicos, con componentes reutilizables, SEO, sitemap e indexación con Google Search Console; despliegue y administración en DigitalOcean.
-- [Grupo CDE Honduras](https://cdegrouphn.com/): desarrollo del sitio corporativo de una firma de arquitectura y supervisión de obra.
+| Proyecto | Alcance | Mi aporte |
+| --- | --- | --- |
+| [SURMEDIC](https://surmedichn.com/) | Catálogo digital de productos y dispositivos médicos. | Diseño responsivo, SEO y rendimiento, gestión de dominios y DNS, y despliegue en DigitalOcean App Platform. |
+| [BIOSYNTESIS](https://biosyntesishn.com/) | Sitio de soluciones médicas, ortopedia e implantes quirúrgicos. | Componentes reutilizables, SEO, sitemap e indexación con Google Search Console; despliegue y administración en DigitalOcean. |
+| [Grupo CDE Honduras](https://cdegrouphn.com/) | Sitio de una firma de arquitectura y supervisión de obra. | Desarrollo del sitio corporativo. |
 
 **Colaboraciones profesionales · sitios y aplicaciones públicos**
 
-- [Whole Bible Community](https://wholebiblecommunity.com/): Participación en desarrollo backend y frontend, además de aportes a las aplicaciones móviles con Flutter ([Android](https://play.google.com/store/apps/details?id=com.wholebiblecommunity.app), [iOS](https://apps.apple.com/us/app/whole-bible-community/id6767597237)).
+- [Whole Bible Community](https://wholebiblecommunity.com/): desarrollo backend y frontend, y aportes a las aplicaciones Flutter para [Android](https://play.google.com/store/apps/details?id=com.wholebiblecommunity.app) e [iOS](https://apps.apple.com/us/app/whole-bible-community/id6767597237).
 
 **Proyectos personales y académicos · repositorios públicos**
 
-- [Local Infrastructure](https://github.com/raanariba/local_infrastructure): Infraestructura reutilizable para entornos de desarrollo locales con Docker Compose, automatización y servicios compartidos.
-- [Laboratorio Oracle](https://github.com/raanariba/Laboratorio_Oracle): Ejercicios prácticos de bases de datos Oracle.
-- [SIATHCPLUS](https://github.com/raanariba/SIATHCPLUS): Proyecto académico en C++ que modela procesos básicos de administración de talento humano.
-- **Servidores de video:** experimentos complementarios de conversión a HLS y comparación de rendimiento: [implementación NestJS](https://github.com/raanariba/videoServerNestjs), [implementación FastAPI](https://github.com/raanariba/videoServerFastAPI) y [benchmark](https://github.com/raanariba/benchmarkVideoServer).
+- [Local Infrastructure](https://github.com/raanariba/local_infrastructure): entornos locales reutilizables con Docker Compose, automatización y servicios compartidos.
+- [Laboratorio Oracle](https://github.com/raanariba/Laboratorio_Oracle): ejercicios prácticos de bases de datos Oracle.
+- [SIATHCPLUS](https://github.com/raanariba/SIATHCPLUS): proyecto académico en C++ sobre administración de talento humano.
+- **Servidores de video:** conversión a HLS con [NestJS](https://github.com/raanariba/videoServerNestjs) y [FastAPI](https://github.com/raanariba/videoServerFastAPI), con un [benchmark de rendimiento](https://github.com/raanariba/benchmarkVideoServer).
 
 ## Cursos
 

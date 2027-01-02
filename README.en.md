@@ -99,31 +99,34 @@ Workflow automation, enterprise systems integration, and messaging.
 
 **Institutional projects**
 
-- **SEDUC:** contributed to national education information systems, including [SACE](https://sace.se.gob.hn/) (school administration, enrollment, assessment, and student promotion) and **SIIEH**.
-- **Colegio Médico de Honduras:**
-  - [CENEMEC](https://cenemec.colegiomedicohn.com/) (institutional sign-in): the **Medical Societies Management System (SAS)** became a module within the platform. I work on its development, maintenance, and integration to support administrative workflows and data management for medical societies.
-  - [LEGAL CMH](https://legal.colegiomedicohn.com/): ongoing development and maintenance of a legal case management system, including digitized procedures, backend functionality, databases, and reporting with Laravel, PHP, and MySQL.
-  - **Medical Certificates System:** platform and large database maintenance, including backup, recovery, and checks for data integrity, consistency, and availability.
-  - **Production server support and migration preparation:** [Certificado Vial](https://certificadovial.colegiomedico.hn/) and [CMH en Línea](https://online.colegiomedico.hn/), both with public portals. For CMH en Línea, I also troubleshot and optimized applications, web services, and databases.
+| Project | Scope | My contribution |
+| --- | --- | --- |
+| [SACE](https://sace.se.gob.hn/) and **SIIEH** | National education information systems. SACE covers school administration, enrollment, assessment, and student promotion. | Development and administration of education systems for SEDUC. |
+| [CENEMEC](https://cenemec.colegiomedicohn.com/) | Medical Societies Management System (SAS), a module under development with institutional sign-in. | Development, maintenance, and integration of features for managing medical societies' administrative workflows and data. |
+| [LEGAL CMH](https://legal.colegiomedicohn.com/) | Legal case management system for CMH, still under development. | Backend development, maintenance, digitized procedures, data management, and reporting with Laravel, PHP, and MySQL. |
+| **Medical Certificates System** | Institutional CMH platform with large databases. | Maintenance, backup, recovery, and checks for data integrity, consistency, and availability. |
+| [Certificado Vial](https://certificadovial.colegiomedico.hn/) and [CMH en Línea](https://online.colegiomedico.hn/) | Public CMH portals in production. | Server support and migration preparation. For CMH en Línea, also troubleshooting and optimization of applications, web services, and databases. |
 
 **Independent professional projects · public websites**
 
-Publicly accessible corporate websites for medical and architecture firms, still under development. The medical projects use Next.js, React, and TypeScript.
+All three sites are live and still under development. SURMEDIC and BIOSYNTESIS use Next.js, React, and TypeScript.
 
-- [SURMEDIC](https://surmedichn.com/): responsive site with a catalog of medical products and devices, SEO and performance optimization, domain and DNS management, and deployment on DigitalOcean App Platform.
-- [BIOSYNTESIS](https://biosyntesishn.com/): website for medical solutions, orthopedics, and surgical implants, with reusable components, SEO, a sitemap, and indexing with Google Search Console; deployed and managed on DigitalOcean.
-- [Grupo CDE Honduras](https://cdegrouphn.com/): corporate website development for an architecture and construction supervision firm.
+| Project | Scope | My contribution |
+| --- | --- | --- |
+| [SURMEDIC](https://surmedichn.com/) | Digital catalog for medical products and devices. | Responsive design, SEO and performance optimization, domain and DNS management, and deployment on DigitalOcean App Platform. |
+| [BIOSYNTESIS](https://biosyntesishn.com/) | Website for medical solutions, orthopedics, and surgical implants. | Reusable components, SEO, sitemap, and indexing with Google Search Console; deployment and administration on DigitalOcean. |
+| [Grupo CDE Honduras](https://cdegrouphn.com/) | Website for an architecture and construction supervision firm. | Corporate website development. |
 
 **Professional collaborations · public websites and apps**
 
-- [Whole Bible Community](https://wholebiblecommunity.com/): Contributed to backend and frontend development, as well as to the Flutter mobile apps ([Android](https://play.google.com/store/apps/details?id=com.wholebiblecommunity.app), [iOS](https://apps.apple.com/us/app/whole-bible-community/id6767597237)).
+- [Whole Bible Community](https://wholebiblecommunity.com/): backend and frontend development, plus contributions to the Flutter apps for [Android](https://play.google.com/store/apps/details?id=com.wholebiblecommunity.app) and [iOS](https://apps.apple.com/us/app/whole-bible-community/id6767597237).
 
 **Personal and academic projects · public repositories**
 
-- [Local Infrastructure](https://github.com/raanariba/local_infrastructure): Reusable infrastructure for local development environments using Docker Compose, automation, and shared services.
-- [Oracle Lab](https://github.com/raanariba/Laboratorio_Oracle): Hands-on Oracle database exercises.
-- [SIATHCPLUS](https://github.com/raanariba/SIATHCPLUS): Academic C++ project modeling basic human resources administration processes.
-- **Video servers:** complementary experiments for HLS conversion and performance comparison: [NestJS implementation](https://github.com/raanariba/videoServerNestjs), [FastAPI implementation](https://github.com/raanariba/videoServerFastAPI), and [benchmark](https://github.com/raanariba/benchmarkVideoServer).
+- [Local Infrastructure](https://github.com/raanariba/local_infrastructure): reusable local development environments with Docker Compose, automation, and shared services.
+- [Oracle Lab](https://github.com/raanariba/Laboratorio_Oracle): hands-on Oracle database exercises.
+- [SIATHCPLUS](https://github.com/raanariba/SIATHCPLUS): academic project in C++ on human resources administration.
+- **Video servers:** conversion to HLS with [NestJS](https://github.com/raanariba/videoServerNestjs) and [FastAPI](https://github.com/raanariba/videoServerFastAPI), plus a [performance benchmark](https://github.com/raanariba/benchmarkVideoServer).
 
 ## Courses
 
