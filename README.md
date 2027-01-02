@@ -129,6 +129,7 @@ Los tres sitios están en línea y siguen en desarrollo. SURMEDIC y BIOSYNTESIS 
 
 ## Cursos
 
+- `Database Foundations (Español) — Oracle Academy / INFOP` · 2 de noviembre de 2026
 - `Scrum Master — PROMESYS` · `Auditoría en Procesos — PROMESYS` · `Business Intelligence — New Horizons` · `Power BI — USAID` · `Bases de datos MySQL`
 - `Django — PROMESYS` · `Angular — Coursera` · `JavaScript — BI Technology` · `HTML y CSS — New Horizons` · `Introducción al diseño web`
 - `Kubernetes — Higtech Corporation` · `BPMN — Higtech Corporation` · `DevOps`
