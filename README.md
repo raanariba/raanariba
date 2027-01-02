@@ -18,30 +18,35 @@
 
 ## Perfil
 
-Desarrollador Full Stack con **más de una década en sistemas empresariales** y **más de 6 años de experiencia en datos, integración y BI**. Combino frontend y backend con modelado de bases de datos, procesos ETL e infraestructura, desde el análisis de requerimientos hasta el despliegue.
+Desarrollador Full Stack con **más de una década en tecnología** y **más de 6 años en datos, integración e inteligencia de negocios (BI)**. Desarrollo sistemas empresariales y soluciones de datos, desde el análisis de requerimientos y el modelado hasta el despliegue y la operación.
 
 > Gran parte de mi experiencia está en repositorios privados o corporativos de GitLab; este portafolio público no refleja todas mis contribuciones profesionales.
 
 ## Experiencia profesional
 
-- **Colegio Médico de Honduras — Asistente sénior de TI (actualidad):** trabajo en sistemas financieros y **CMH System**, desarrollando soluciones institucionales y participando en la migración de datos a SAP.
+- **Colegio Médico de Honduras (CMH) — Asistente sénior de TI (actualidad):** desarrollo y soporte de **CMH System**, sistemas financieros y plataformas institucionales. Migración e integración de datos hacia SAP, con experiencia en SAP HANA, validación y conciliación de datos financieros y contables, y automatización de procesos. Respuesta a incidentes, preservación de evidencias digitales, informes técnicos con recomendaciones de seguridad y recuperación de servicios.
+- **Secretaría de Educación de Honduras (SEDUC) · Organización de Estados Iberoamericanos (OEI) — Consultoría reciente:** integración y optimización de bases de datos educativas con SQL Server, procedimientos almacenados, vistas y consultas avanzadas. Procesos ETL y Data Warehouse para consolidar y validar estadísticas educativas y automatizar indicadores y reportes con Power BI y SSRS.
+- **Secretaría de Educación · USINIEH — Trayectoria institucional:** desarrollo y administración de sistemas de información educativa, infraestructura tecnológica y servicios empresariales; coordinación técnica de bases de datos e inteligencia de negocios.
 - **Higher Honduras — Desarrollador web:** desarrollo web y móvil para Whole Bible Community y Dalamar Homes, y despliegues con Docker y Kubernetes.
 - **DERMALOG | REPRIMHSA:** implementación y sincronización de un sistema de gestión fronteriza.
-- **Secretaría de Educación | USINIEH:** desarrollo y administración de sistemas educativos, bases de datos e inteligencia de negocios.
 
 ## Tecnologías y experiencia
 
-**Backend, frontend y móvil**
+**Backend y APIs**
 
-APIs REST, microservicios y arquitectura dirigida por eventos, con experiencia complementaria en interfaces web y aplicaciones móviles con Flutter.
+APIs REST, microservicios y arquitectura dirigida por eventos. Experiencia previa con **Visual FoxPro, VB.NET y Pascal**.
 
-<img src="https://skillicons.dev/icons?i=php,laravel,nestjs,nodejs,ts,python,django,fastapi,java,cpp,dotnet,angular,react,vite,nextjs,flutter,dart,js,html,css,firebase&amp;perline=11" alt="PHP, Laravel, NestJS, Node.js, TypeScript, Python, Django, FastAPI, Java, C++, .NET, Angular, React, Vite, Next.js, Flutter, Dart, JavaScript, HTML, CSS y Firebase" />
+<img src="https://skillicons.dev/icons?i=php,laravel,nestjs,nodejs,python,django,fastapi,java,cpp,dotnet" alt="PHP, Laravel, NestJS, Node.js, Python, Django, FastAPI, Java, C++ y .NET" />
 
-Experiencia previa con **Visual FoxPro, VB.NET y Pascal**.
+**Frontend y desarrollo móvil**
 
-**Bases de datos y BI**
+Interfaces web responsivas y aplicaciones móviles con Flutter.
 
-Más de **6 años** en datos, integración y BI: administración, modelado, optimización, ETL y Data Warehouse; reportes con SSRS, Power BI, KNIME y Pentaho.
+<img src="https://skillicons.dev/icons?i=ts,angular,react,vite,nextjs,flutter,dart,js,html,css,firebase" alt="TypeScript, Angular, React, Vite, Next.js, Flutter, Dart, JavaScript, HTML, CSS y Firebase" />
+
+**Bases de datos e ingeniería de datos**
+
+Administración, modelado y optimización de bases de datos, procesos ETL y Data Warehouse.
 
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL y MongoDB" />
@@ -49,37 +54,82 @@ Más de **6 años** en datos, integración y BI: administración, modelado, opti
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/couchdb/couchdb-original.svg" width="48" height="48" alt="CouchDB" title="CouchDB" />
   <img src="https://cdn.simpleicons.org/mariadb/6AA6B7" width="48" height="48" alt="MariaDB" title="MariaDB" />
   <img src="https://cdn.simpleicons.org/sap/0FAAFF" width="48" height="48" alt="SAP HANA" title="SAP HANA" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="48" height="48" alt="Power BI" title="Power BI" />
 </p>
 
-**DevOps e infraestructura**
+**Inteligencia de negocios**
 
-Contenedores, orquestación con Rancher Community, escalado con KEDA, mensajería, automatización, despliegues y observabilidad; enfoque actual en cloud y sistemas distribuidos.
+Indicadores y reportes con Power BI y SQL Server Reporting Services (SSRS); experiencia con KNIME y Pentaho.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="48" height="48" alt="Power BI" title="Power BI" />
+
+**DevOps y cloud**
+
+Despliegues y observabilidad de sistemas distribuidos, con contenedores, orquestación con Rancher Community y escalado con KEDA.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,rabbitmq,linux,ubuntu,debian,windows,bash,git,gitlab,githubactions&amp;perline=10" alt="Docker, Kubernetes, Nginx, RabbitMQ, Linux, Ubuntu, Debian, Windows, Bash, Git, GitLab y GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,gitlab,githubactions" alt="Docker, Kubernetes, Git, GitLab y GitHub Actions" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rancher/rancher-original.svg" width="48" height="48" alt="Rancher" title="Rancher Community" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/centos/centos-original.svg" width="48" height="48" alt="CentOS" title="CentOS" />
   <img src="https://raw.githubusercontent.com/kedacore/keda/main/images/logos/keda-icon-colour.png" width="48" height="48" alt="KEDA" title="KEDA" />
-  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="48" height="48" alt="n8n" title="n8n" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/digitalocean/digitalocean-original.svg" width="48" height="48" alt="DigitalOcean" title="DigitalOcean" />
+</p>
+
+**Infraestructura y sistemas operativos**
+
+Administración de servidores Linux y Windows Server y de servicios web con Nginx e IIS.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,windows,nginx" alt="Linux, Ubuntu, Debian, Windows y Nginx" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/centos/centos-original.svg" width="48" height="48" alt="CentOS" title="CentOS" />
+</p>
+
+**Ciberseguridad**
+
+Análisis de amenazas y respuesta defensiva (contención, mitigación y remediación), fortalecimiento de servidores y servicios web, y continuidad operativa.
+
+**Automatización e integración de sistemas**
+
+Automatización de flujos de trabajo, integración de sistemas empresariales y mensajería.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=bash,rabbitmq" alt="Bash y RabbitMQ" />
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="48" height="48" alt="n8n" title="n8n" />
 </p>
 
 ## Proyectos destacados
 
-**Repositorios privados y sitios públicos en los que colaboré**
+**Proyectos institucionales**
 
-- [SACE](https://sace.se.gob.hn/): Participación profesional en la plataforma nacional para la administración de centros educativos, matrícula, evaluación y promoción estudiantil.
-- [Whole Bible Community](https://wholebiblecommunity.com/): Participación en desarrollo backend y frontend, además de aportes a las aplicaciones móviles con Flutter ([Android](https://play.google.com/store/apps/details?id=com.wholebiblecommunity.app), [iOS](https://apps.apple.com/us/app/whole-bible-community/id6767597237)).
+| Proyecto | Alcance | Mi aporte |
+| --- | --- | --- |
+| [SACE](https://sace.se.gob.hn/) y **SIIEH** | Sistemas nacionales de información educativa. SACE abarca centros educativos, matrícula, evaluación y promoción estudiantil. | Desarrollo y administración de sistemas educativos para SEDUC. |
+| [CENEMEC](https://cenemec.colegiomedicohn.com/) | Sistema de Administración de Sociedades (SAS), módulo en desarrollo con acceso institucional. | Desarrollo, mantenimiento e integración de funciones para la gestión administrativa y de datos de sociedades médicas. |
+| [LEGAL CMH](https://legal.colegiomedicohn.com/) | Sistema de gestión de procesos legales del CMH, en desarrollo. | Backend, mantenimiento, digitalización de trámites, gestión de datos y reportes con Laravel, PHP y MySQL. |
+| [Certificado Vial](https://certificadovial.colegiomedico.hn/) y [CMH en Línea](https://online.colegiomedico.hn/) | Portales públicos del CMH en producción. | Soporte de servidores y preparación de la migración. En CMH en Línea, también diagnóstico y optimización de aplicaciones, servicios web y bases de datos. |
 
-**Repositorios públicos seleccionados**
+**Proyectos profesionales independientes · sitios públicos**
 
-- [Local Infrastructure](https://github.com/raanariba/local_infrastructure): Infraestructura reutilizable para entornos de desarrollo locales con Docker Compose, automatización y servicios compartidos.
-- [SIATHCPLUS](https://github.com/raanariba/SIATHCPLUS): Proyecto académico en C++ que modela procesos básicos de administración de talento humano.
-- **Servidores de video:** experimentos complementarios de conversión a HLS y comparación de rendimiento: [implementación NestJS](https://github.com/raanariba/videoServerNestjs), [implementación FastAPI](https://github.com/raanariba/videoServerFastAPI) y [benchmark](https://github.com/raanariba/benchmarkVideoServer).
+Los tres sitios están en línea y siguen en desarrollo. SURMEDIC y BIOSYNTESIS utilizan Next.js, React y TypeScript.
+
+| Proyecto | Alcance | Mi aporte |
+| --- | --- | --- |
+| [SURMEDIC](https://surmedichn.com/) | Catálogo digital de productos y dispositivos médicos. | Diseño responsivo, SEO y rendimiento, gestión de dominios y DNS, y despliegue en DigitalOcean App Platform. |
+| [BIOSYNTESIS](https://biosyntesishn.com/) | Sitio de soluciones médicas, ortopedia e implantes quirúrgicos. | Componentes reutilizables, SEO, sitemap e indexación con Google Search Console; despliegue y administración en DigitalOcean. |
+| [Grupo CDE Honduras](https://cdegrouphn.com/) | Sitio de una firma de arquitectura y supervisión de obra. | Desarrollo del sitio corporativo. |
+
+**Colaboraciones profesionales · sitios y aplicaciones públicos**
+
+- [Whole Bible Community](https://wholebiblecommunity.com/): desarrollo backend y frontend, y aportes a las aplicaciones Flutter para [Android](https://play.google.com/store/apps/details?id=com.wholebiblecommunity.app) e [iOS](https://apps.apple.com/us/app/whole-bible-community/id6767597237).
+
+**Proyectos personales y académicos · repositorios públicos**
+
+- [Local Infrastructure](https://github.com/raanariba/local_infrastructure): entornos locales reutilizables con Docker Compose, automatización y servicios compartidos.
+- [Laboratorio Oracle](https://github.com/raanariba/Laboratorio_Oracle): ejercicios prácticos de bases de datos Oracle.
+- [SIATHCPLUS](https://github.com/raanariba/SIATHCPLUS): proyecto académico en C++ sobre administración de talento humano.
+- **Servidores de video:** conversión a HLS con [NestJS](https://github.com/raanariba/videoServerNestjs) y [FastAPI](https://github.com/raanariba/videoServerFastAPI), con un [benchmark de rendimiento](https://github.com/raanariba/benchmarkVideoServer).
 
 ## Cursos
 
+- `Database Foundations (Español) — Oracle Academy / INFOP`
 - `Scrum Master — PROMESYS` · `Auditoría en Procesos — PROMESYS` · `Business Intelligence — New Horizons` · `Power BI — USAID` · `Bases de datos MySQL`
 - `Django — PROMESYS` · `Angular — Coursera` · `JavaScript — BI Technology` · `HTML y CSS — New Horizons` · `Introducción al diseño web`
 - `Kubernetes — Higtech Corporation` · `BPMN — Higtech Corporation` · `DevOps`

@@ -1,3 +1,17 @@
+## 0.3.1 (2027-01-02)
+
+### Docs
+
+- **profile**: clarify project contributions, development status, and migration responsibilities
+- **profile**: simplify featured projects and add the Oracle Academy / INFOP course
+
+## 0.3.0 (2027-01-02)
+
+### Feat
+
+- **profile**: showcase recent consulting and software projects
+- **profile**: align full stack and data presentation
+
 ## 0.2.0 (2026-10-29)
 
 ### Feat
