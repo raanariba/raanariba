@@ -101,10 +101,9 @@ Workflow automation, enterprise systems integration, and messaging.
 
 - **SEDUC:** contributed to national education information systems, including [SACE](https://sace.se.gob.hn/) (school administration, enrollment, assessment, and student promotion) and **SIIEH**.
 - **Colegio Médico de Honduras:**
-  - [CENEMEC](https://cenemec.colegiomedicohn.com/) (institutional sign-in): ongoing development of the platform's SAS module.
+  - [CENEMEC](https://cenemec.colegiomedicohn.com/) (institutional sign-in): the **Medical Societies Management System (SAS)** became a module within the platform. I work on its development, maintenance, and integration to support administrative workflows and data management for medical societies.
   - [LEGAL CMH](https://legal.colegiomedicohn.com/): ongoing development and maintenance of a legal case management system, including digitized procedures, backend functionality, databases, and reporting with Laravel, PHP, and MySQL.
   - **Medical Certificates System:** platform and large database maintenance, including backup, recovery, and checks for data integrity, consistency, and availability.
-  - **Medical Societies Management System:** development, maintenance, and integration of features for managing medical societies' administrative processes and data.
   - **Production server support and migration preparation:** [Certificado Vial](https://certificadovial.colegiomedico.hn/) and [CMH en Línea](https://online.colegiomedico.hn/), both with public portals. For CMH en Línea, I also troubleshot and optimized applications, web services, and databases.
 
 **Independent professional projects · public websites**
