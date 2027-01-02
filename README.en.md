@@ -101,17 +101,17 @@ Workflow automation, enterprise systems integration, and messaging.
 
 - **SEDUC:** contributed to national education information systems, including [SACE](https://sace.se.gob.hn/) (school administration, enrollment, assessment, and student promotion) and **SIIEH**.
 - **Colegio Médico de Honduras:**
-  - [CENEMEC](https://cenemec.colegiomedicohn.com/) (institutional sign-in): development work on the platform's SAS module.
-  - [LEGAL CMH](https://legal.colegiomedicohn.com/): development and maintenance of a legal case management system, including digitized procedures, backend functionality, databases, and reporting with Laravel, PHP, and MySQL.
+  - [CENEMEC](https://cenemec.colegiomedicohn.com/) (institutional sign-in): ongoing development of the platform's SAS module.
+  - [LEGAL CMH](https://legal.colegiomedicohn.com/): ongoing development and maintenance of a legal case management system, including digitized procedures, backend functionality, databases, and reporting with Laravel, PHP, and MySQL.
   - **Medical Certificates System:** platform and large database maintenance, including backup, recovery, and checks for data integrity, consistency, and availability.
   - **Medical Societies Management System:** development, maintenance, and integration of features for managing medical societies' administrative processes and data.
-  - **Production server support:** [Certificado Vial](https://certificadovial.colegiomedico.hn/) and [CMH en Línea](https://online.colegiomedico.hn/). For CMH en Línea, I also troubleshot and optimized applications, web services, and databases.
+  - **Production server support and migration preparation:** [Certificado Vial](https://certificadovial.colegiomedico.hn/) and [CMH en Línea](https://online.colegiomedico.hn/), both with public portals. For CMH en Línea, I also troubleshot and optimized applications, web services, and databases.
 
 **Independent professional projects · public websites**
 
-Corporate website development for medical and architecture firms. The medical projects use Next.js, React, and TypeScript.
+Publicly accessible corporate websites for medical and architecture firms, still under development. The medical projects use Next.js, React, and TypeScript.
 
-- [SURMEDIC](https://surmedichn.com/): responsive site with a catalog of medical products and devices, SEO and performance optimization, domain and DNS management, and deployment and delivery on DigitalOcean App Platform.
+- [SURMEDIC](https://surmedichn.com/): responsive site with a catalog of medical products and devices, SEO and performance optimization, domain and DNS management, and deployment on DigitalOcean App Platform.
 - [BIOSYNTESIS](https://biosyntesishn.com/): website for medical solutions, orthopedics, and surgical implants, with reusable components, SEO, a sitemap, and indexing with Google Search Console; deployed and managed on DigitalOcean.
 - [Grupo CDE Honduras](https://cdegrouphn.com/): corporate website development for an architecture and construction supervision firm.
 

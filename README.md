@@ -101,17 +101,17 @@ Automatización de flujos de trabajo, integración de sistemas empresariales y m
 
 - **SEDUC:** participación en sistemas nacionales de información educativa, entre ellos [SACE](https://sace.se.gob.hn/) (administración de centros educativos, matrícula, evaluación y promoción estudiantil) y **SIIEH**.
 - **Colegio Médico de Honduras:**
-  - [CENEMEC](https://cenemec.colegiomedicohn.com/) (acceso institucional): desarrollo en el módulo SAS de la plataforma.
-  - [LEGAL CMH](https://legal.colegiomedicohn.com/): desarrollo y mantenimiento del sistema de gestión de procesos legales, con digitalización de trámites, lógica backend, bases de datos y reportes en Laravel, PHP y MySQL.
+  - [CENEMEC](https://cenemec.colegiomedicohn.com/) (acceso institucional): desarrollo en curso del módulo SAS de la plataforma.
+  - [LEGAL CMH](https://legal.colegiomedicohn.com/): desarrollo en curso y mantenimiento del sistema de gestión de procesos legales, con digitalización de trámites, lógica backend, bases de datos y reportes en Laravel, PHP y MySQL.
   - **Sistema de Certificados Médicos:** mantenimiento de la plataforma y de bases de datos de gran volumen, con respaldo, recuperación y verificación de integridad, consistencia y disponibilidad.
   - **Sistema de Administración de Sociedades:** desarrollo, mantenimiento e integración de funcionalidades para la gestión administrativa y de datos de sociedades médicas.
-  - **Soporte de servidores en producción:** [Certificado Vial](https://certificadovial.colegiomedico.hn/) y [CMH en Línea](https://online.colegiomedico.hn/). En CMH en Línea también realicé diagnóstico y optimización de aplicaciones, servicios web y bases de datos.
+  - **Soporte de servidores en producción y preparación para la migración:** [Certificado Vial](https://certificadovial.colegiomedico.hn/) y [CMH en Línea](https://online.colegiomedico.hn/), ambos con portales públicos. En CMH en Línea también realicé diagnóstico y optimización de aplicaciones, servicios web y bases de datos.
 
 **Proyectos profesionales independientes · sitios públicos**
 
-Desarrollo de sitios corporativos para los sectores médico y de arquitectura. Los proyectos del sector médico utilizan Next.js, React y TypeScript.
+Sitios corporativos de los sectores médico y de arquitectura, disponibles al público y aún en desarrollo. Los proyectos del sector médico utilizan Next.js, React y TypeScript.
 
-- [SURMEDIC](https://surmedichn.com/): sitio responsivo con catálogo de productos y dispositivos médicos, optimización de SEO y rendimiento, gestión de dominios y DNS, y despliegue y entrega en DigitalOcean App Platform.
+- [SURMEDIC](https://surmedichn.com/): sitio responsivo con catálogo de productos y dispositivos médicos, optimización de SEO y rendimiento, gestión de dominios y DNS, y despliegue en DigitalOcean App Platform.
 - [BIOSYNTESIS](https://biosyntesishn.com/): sitio de soluciones médicas, ortopedia e implantes quirúrgicos, con componentes reutilizables, SEO, sitemap e indexación con Google Search Console; despliegue y administración en DigitalOcean.
 - [Grupo CDE Honduras](https://cdegrouphn.com/): desarrollo del sitio corporativo de una firma de arquitectura y supervisión de obra.
 
