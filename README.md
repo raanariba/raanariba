@@ -104,7 +104,6 @@ Automatización de flujos de trabajo, integración de sistemas empresariales y m
 | [SACE](https://sace.se.gob.hn/) y **SIIEH** | Sistemas nacionales de información educativa. SACE abarca centros educativos, matrícula, evaluación y promoción estudiantil. | Desarrollo y administración de sistemas educativos para SEDUC. |
 | [CENEMEC](https://cenemec.colegiomedicohn.com/) | Sistema de Administración de Sociedades (SAS), módulo en desarrollo con acceso institucional. | Desarrollo, mantenimiento e integración de funciones para la gestión administrativa y de datos de sociedades médicas. |
 | [LEGAL CMH](https://legal.colegiomedicohn.com/) | Sistema de gestión de procesos legales del CMH, en desarrollo. | Backend, mantenimiento, digitalización de trámites, gestión de datos y reportes con Laravel, PHP y MySQL. |
-| **Sistema de Certificados Médicos** | Plataforma institucional del CMH con bases de datos de gran volumen. | Mantenimiento, respaldo, recuperación y controles de integridad, consistencia y disponibilidad. |
 | [Certificado Vial](https://certificadovial.colegiomedico.hn/) y [CMH en Línea](https://online.colegiomedico.hn/) | Portales públicos del CMH en producción. | Soporte de servidores y preparación de la migración. En CMH en Línea, también diagnóstico y optimización de aplicaciones, servicios web y bases de datos. |
 
 **Proyectos profesionales independientes · sitios públicos**

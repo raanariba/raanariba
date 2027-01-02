@@ -104,7 +104,6 @@ Workflow automation, enterprise systems integration, and messaging.
 | [SACE](https://sace.se.gob.hn/) and **SIIEH** | National education information systems. SACE covers school administration, enrollment, assessment, and student promotion. | Development and administration of education systems for SEDUC. |
 | [CENEMEC](https://cenemec.colegiomedicohn.com/) | Medical Societies Management System (SAS), a module under development with institutional sign-in. | Development, maintenance, and integration of features for managing medical societies' administrative workflows and data. |
 | [LEGAL CMH](https://legal.colegiomedicohn.com/) | Legal case management system for CMH, still under development. | Backend development, maintenance, digitized procedures, data management, and reporting with Laravel, PHP, and MySQL. |
-| **Medical Certificates System** | Institutional CMH platform with large databases. | Maintenance, backup, recovery, and checks for data integrity, consistency, and availability. |
 | [Certificado Vial](https://certificadovial.colegiomedico.hn/) and [CMH en Línea](https://online.colegiomedico.hn/) | Public CMH portals in production. | Server support and migration preparation. For CMH en Línea, also troubleshooting and optimization of applications, web services, and databases. |
 
 **Independent professional projects · public websites**
